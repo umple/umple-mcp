@@ -2,6 +2,8 @@
 
 MCP (Model Context Protocol) server for Umple, so AI tools (Claude Code, Cursor, VS Code…) can use Umple directly. Issue: umple/umple#2275 (https://github.com/umple/umple/issues/2275)
 
+Before starting new work, read `HANDOFF.md`: current status, verified facts about umplesync, and the next steps with their specs.
+
 ## Commands
 - `npm install`: install dependencies
 - `npm run build`: compile `src/` to `build/`
@@ -12,6 +14,7 @@ MCP (Model Context Protocol) server for Umple, so AI tools (Claude Code, Cursor,
 ## Rules
 - Never write to stdout in the server (no `console.log`): stdout carries the MCP messages. Use `console.error`.
 - Call `umplesync.jar` directly, never `compiler.php`.
+- When a tool is added or changed, also update `README.md`, the status table in `HANDOFF.md`, and the user manual page in umple/umple (`build/reference/5003UmpleMCPServer.txt`).
 - Refer to the issue as `umple/umple#2275`, never plain `#2275` (that would link to this repo's own issues).
 
 ## Commits
